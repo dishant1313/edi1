@@ -11,3 +11,8 @@ streamlit-webrtc==0.45.0
 pyttsx3
 av
 aiortc
+pyaudio
+scipy
+fpdf
+mediapipe
+# pysocialforce  # Uncomment if available, or install from git

@@ -64,7 +64,7 @@ htmlcov/
 *.tmp
 
 # --- Streamlit specific ---
-.streamlit/
+# .streamlit/
 *.pyc
 
 # --- Media & model files (you should NOT upload these to GitHub) ---
